@@ -1,7 +1,7 @@
-==========
+
 README.md
 AquaShine — Sistem Manajemen Car Wash & Auto Detailing
-=====================================================
+
 
 ## Identitas Kelompok 10
 
